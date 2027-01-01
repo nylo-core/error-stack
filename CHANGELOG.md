@@ -1,3 +1,9 @@
+## [2.2.1] - 2027-01-01
+
+### Changed
+
+* Updated the license year to 2027
+
 ## [2.2.0] - 2026-11-16
 
 ### Changed
